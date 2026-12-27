@@ -16,16 +16,21 @@ Une carte élégante et animée pour vos appareils électroménagers, installabl
 
 ## Installation
 1. Ajoutez ce dépôt dans HACS en tant que **Dépôt Personnalisé** (Custom Repository).
-2. Recherchez "Ultra Appliance Card" et installez-la.
+2. Recherchez "Nexus Électroménager" et installez-la.
 3. Redémarrez votre interface Lovelace.
 
 ## Utilisation
 ```yaml
-type: custom:ultra-appliance-card
-name: "Lave-Vaisselle"
-icon: "mdi:dishwasher"
-color: "#7CFFB2"
-entity: sensor.lave_vaisselle_etat
-power_entity: sensor.lave_vaisselle_power
-progress_entity: sensor.lave_vaisselle_progression
-door_entity: binary_sensor.lave_vaisselle_porte
+type: custom:appliance-card
+appliance_type: dishwasher
+entities:
+  washing_machine: sensor.lave_linge_etat
+  dishwasher: sensor.lave_vaisselle_etat
+  fridge: binary_sensor.refrigerateur_porte
+sensors:
+  dishwasher:
+    - entity: sensor.lave_vaisselle_puissance
+      name: Puissance
+    - entity: sensor.lave_vaisselle_temps_restant
+      name: Temps restant
+```
