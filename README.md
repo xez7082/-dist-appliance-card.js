@@ -8,6 +8,10 @@
 
 *Anciennement « Ultra Appliance Card ».*
 
+<img src="img/apercu.jpg" alt="Trois états d’un lave-linge : remplissage, lavage et fin de cycle" width="100%" />
+
+*Le dessin change avec le cycle : remplissage, lavage, fin.*
+
 Une carte élégante et animée pour vos appareils électroménagers, installable via HACS.
 
 ## Installation
