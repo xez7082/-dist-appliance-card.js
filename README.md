@@ -1,5 +1,7 @@
 # 🧼 Ultra Appliance Card for Home Assistant
 
+[![Discord](https://img.shields.io/discord/1586764429154975865?color=7289da&logo=discord&logoColor=white)](https://discord.gg/KV7V337FuM)
+
 Une carte élégante et animée pour vos appareils électroménagers, installable via HACS.
 
 ## Installation
