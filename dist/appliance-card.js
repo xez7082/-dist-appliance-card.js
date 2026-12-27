@@ -223,3 +223,11 @@ class ApplianceCard extends HTMLElement {
   }
 }
 customElements.define('appliance-card', ApplianceCard);
+
+window.customCards = window.customCards || [];
+if (!window.customCards.some(c => c.type === "appliance-card")) window.customCards.push({
+  type: "appliance-card",
+  name: "Nexus Électroménager",
+  description: "L’état animé de vos appareils électroménagers",
+  preview: false
+});
